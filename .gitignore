@@ -1,0 +1,4 @@
+dist/
+.DS_Store
+*.dylib
+node_modules/
